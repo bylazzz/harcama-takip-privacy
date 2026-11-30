@@ -1,44 +1,164 @@
-<section id="silme">
-  <h2>Hesap ve Veri Silme Talebi — Harcama Takip</h2>
-  <p>
-    <strong>Harcama Takip</strong> (paket adı: <code>com.anonymus.harcamatakip</code>) uygulaması için
-    hesabınızın ve ilişkili verilerinizin silinmesini talep etmek amacıyla aşağıdaki adımları izleyebilirsiniz.
-  </p>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası — Harcama Takip</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 24px 18px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.8rem;
+      line-height: 1.25;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+    .meta {
+      font-size: 0.92rem;
+      color: #4b5563;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      color: #111827;
+      border-bottom: 1px solid #e5e7eb;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 18px;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+    ul, ol {
+      padding-left: 22px;
+      margin-top: 6px;
+      margin-bottom: 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background-color: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.92em;
+    }
+    section#silme {
+      margin-top: 28px;
+    }
+    a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Gizlilik Politikası — Harcama Takip</h1>
+    <p class="meta"><strong>Son güncelleme:</strong> 30 Kasım 2026</p>
 
-  <h3>1. Silme Adımları</h3>
-  <ol>
-    <li>
-      Cihazınızdaki yerel kayıtları (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık verileri)
-      uygulama içindeki silme seçeneklerinden veya cihaz ayarlarından uygulama verilerini temizleyerek
-      doğrudan silebilirsiniz.
-    </li>
-    <li>
-      Bulut senkronizasyonu veya Firebase (<code>harcama-takip-cda82</code>) altyapısında tutulan hesap
-      veya bulut verilerinizin silinmesini istemek için <strong>resatmenekse.43@gmail.com</strong>
-      adresine e-posta gönderin.
-    </li>
-    <li>
-      Talebinizi işleme alabilmemiz için e-postanın konu satırına <em>"Harcama Takip Hesap ve Veri Silme Talebi"</em>
-      yazın ve hesapla ilişkili oturum/e-posta bilginizi belirtin.
-    </li>
-  </ol>
+    <p>
+      <strong>Harcama Takip</strong> (paket adı: <code>com.anonymus.harcamatakip</code>) uygulaması,
+      kullanıcıların gelir, gider, taksit, bütçe, hatırlatıcı ve varlık kayıtlarını düzenlemelerine
+      yardımcı olmak amacıyla geliştirilmiştir.
+    </p>
 
-  <h3>2. Silinen Veriler, Saklanan Veriler ve Saklama Süreleri</h3>
-  <ul>
-    <li>
-      <strong>Silinen veriler:</strong> Talep doğrulandığında kullanıcıya ait bulut kayıtları, finansal
-      kayıtlar (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık kayıtları) ve ilişkili hesap/senkronizasyon
-      verileri sistemlerden silinir.
-    </li>
-    <li>
-      <strong>Saklama süresi:</strong> Silme talepleri makul operasyonel süre içinde (en geç 30 gün içinde)
-      tamamlanır. Yasal yükümlülükler, güvenlik kayıtları veya teknik yedekleme döngüleri nedeniyle
-      zorunlu olarak tutulması gereken kayıtlar, ilgili mevzuat veya yedekleme süresi dolduktan sonra
-      kaldırılır.
-    </li>
-  </ul>
+    <h2>1. Toplanan ve İşlenen Veriler</h2>
+    <ul>
+      <li>
+        <strong>Kullanıcı kayıtları:</strong> Gelir, gider, taksit, bütçe, hatırlatıcı ve varlık
+        verileri cihazınızda yerel olarak ve bulut eşitleme kullanıldığında Firebase
+        (<code>harcama-takip-cda82</code>) altyapısında saklanır.
+      </li>
+      <li>
+        <strong>Hesap ve oturum bilgileri:</strong> Giriş ve senkronizasyon özellikleri kullanıldığında
+        temel hesap tanımlayıcıları kimlik doğrulama ve veri senkronizasyonu amacıyla işlenir.
+      </li>
+      <li>
+        <strong>Cihaz izinleri ve bildirimler:</strong> Hatırlatıcı bildirimleri ve dosya dışa
+        aktarma özellikleri yalnızca ilgili işlevi kullandığınızda veya izin verdiğinizde çalışır.
+      </li>
+    </ul>
 
-  <p>
-    <strong>İletişim:</strong> <a href="mailto:resatmenekse.43@gmail.com">resatmenekse.43@gmail.com</a>
-  </p>
-</section>
+    <h2>2. Verilerin Kullanımı ve Paylaşımı</h2>
+    <p>
+      Verileriniz üçüncü taraflara satılmaz veya kiralanmaz. Altyapı sağlayıcıları (örneğin
+      Firebase ve barındırma sağlayıcıları), yalnızca hizmetin teknik olarak çalışması kapsamında
+      veri işler.
+    </p>
+
+    <h2>3. Veri Silme ve İletişim</h2>
+    <p>
+      Cihazınızdaki yerel verileri uygulama içinden veya uygulama verilerini temizleyerek
+      silebilirsiniz. Bulut verilerinizin silinmesi veya gizlilik ile ilgili sorularınız için
+      bize ulaşabilirsiniz.
+    </p>
+    <p>
+      <strong>İletişim:</strong> <a href="mailto:resatmenekse.43@gmail.com">resatmenekse.43@gmail.com</a>
+    </p>
+
+    <section id="silme">
+      <h2>Hesap ve Veri Silme Talebi — Harcama Takip</h2>
+      <p>
+        <strong>Harcama Takip</strong> (paket adı: <code>com.anonymus.harcamatakip</code>) uygulaması
+        için hesabınızın ve ilişkili verilerinizin silinmesini talep etmek amacıyla aşağıdaki adımları
+        izleyebilirsiniz.
+      </p>
+
+      <h3>1. Silme Adımları</h3>
+      <ol>
+        <li>
+          Cihazınızdaki yerel kayıtları (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık
+          verileri) uygulama içindeki silme seçeneklerinden veya cihaz ayarlarından uygulama
+          verilerini temizleyerek doğrudan silebilirsiniz.
+        </li>
+        <li>
+          Bulut senkronizasyonu veya Firebase (<code>harcama-takip-cda82</code>) altyapısında tutulan
+          hesap veya bulut verilerinizin silinmesini istemek için
+          <strong>resatmenekse.43@gmail.com</strong> adresine e-posta gönderin.
+        </li>
+        <li>
+          Talebinizi işleme alabilmemiz için e-postanın konu satırına
+          <em>"Harcama Takip Hesap ve Veri Silme Talebi"</em> yazın ve hesapla ilişkili
+          oturum/e-posta bilginizi belirtin.
+        </li>
+      </ol>
+
+      <h3>2. Silinen Veriler, Saklanan Veriler ve Saklama Süreleri</h3>
+      <ul>
+        <li>
+          <strong>Silinen veriler:</strong> Talep doğrulandığında kullanıcıya ait bulut kayıtları,
+          finansal kayıtlar (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık kayıtları) ve
+          ilişkili hesap/senkronizasyon verileri sistemlerden silinir.
+        </li>
+        <li>
+          <strong>Saklama süresi:</strong> Silme talepleri makul operasyonel süre içinde (en geç 30
+          gün içinde) tamamlanır. Yasal yükümlülükler, güvenlik kayıtları veya teknik yedekleme
+          döngüleri nedeniyle zorunlu olarak tutulması gereken kayıtlar, ilgili mevzuat veya
+          yedekleme süresi dolduktan sonra kaldırılır.
+        </li>
+      </ul>
+
+      <p>
+        <strong>İletişim:</strong> <a href="mailto:resatmenekse.43@gmail.com">resatmenekse.43@gmail.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
