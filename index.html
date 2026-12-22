@@ -50,12 +50,6 @@
     li {
       margin-bottom: 8px;
     }
-    code {
-      background-color: #f3f4f6;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 0.92em;
-    }
     section#silme {
       margin-top: 28px;
     }
@@ -71,43 +65,94 @@
 <body>
   <main class="container">
     <h1>Gizlilik Politikası — Harcama Takip</h1>
-    <p class="meta"><strong>Son güncelleme:</strong> 30 Kasım 2026</p>
+    <p class="meta"><strong>Son güncelleme:</strong> 22 Aralık 2026</p>
 
     <p>
-      <strong>Harcama Takip</strong> uygulaması,
-      kullanıcıların gelir, gider, taksit, bütçe, hatırlatıcı ve varlık kayıtlarını düzenlemelerine
-      yardımcı olmak amacıyla geliştirilmiştir.
+      <strong>Harcama Takip - Bütçe Planlama</strong> uygulaması (<code>com.anonymus.harcamatakip</code>),
+      kullanıcıların gelir, gider, taksit, bütçe, tasarruf hedefleri, hatırlatıcı ve varlık kayıtlarını
+      düzenlemelerine yardımcı olmak amacıyla geliştirilmiştir.
     </p>
 
     <h2>1. Toplanan ve İşlenen Veriler</h2>
     <ul>
       <li>
-        <strong>Kullanıcı kayıtları:</strong> Gelir, gider, taksit, bütçe, hatırlatıcı ve varlık
-        verileri cihazınızda yerel olarak ve bulut eşitleme kullanıldığında Firebase
-        altyapısında saklanır.
+        <strong>Kullanıcı kayıtları:</strong> Gelir, gider, taksit, bütçe, tasarruf hedefleri,
+        tekrarlayan işlemler, hatırlatıcı ve varlık verileri cihazınızda yerel olarak ve bulut
+        eşitleme kullanıldığında Google Firebase altyapısında saklanır.
       </li>
       <li>
-        <strong>Hesap ve oturum bilgileri:</strong> Giriş ve senkronizasyon özellikleri kullanıldığında
-        temel hesap tanımlayıcıları kimlik doğrulama ve veri senkronizasyonu amacıyla işlenir.
+        <strong>Hesap ve oturum bilgileri:</strong> Google ile giriş ve bulut senkronizasyonu
+        özellikleri kullanıldığında temel hesap tanımlayıcıları (e-posta, kullanıcı kimliği gibi)
+        kimlik doğrulama ve veri senkronizasyonu amacıyla işlenir.
       </li>
       <li>
-        <strong>Cihaz izinleri ve bildirimler:</strong> Hatırlatıcı bildirimleri ve dosya dışa
-        aktarma özellikleri yalnızca ilgili işlevi kullandığınızda veya izin verdiğinizde çalışır.
+        <strong>Uygulama kilidi (PIN):</strong> İsteğe bağlı oluşturduğunuz uygulama kilidi şifresi
+        yalnızca cihazınızda yerel olarak saklanır, sunuculara veya buluta gönderilmez.
+      </li>
+      <li>
+        <strong>Reklam ve cihaz verileri (Google AdMob):</strong> Uygulama ücretsiz sunulmakta olup
+        banner reklamlar içerir. Reklamların gösterimi, ölçümü ve kötüye kullanımın önlenmesi
+        amacıyla Google AdMob tarafından Android Reklam Kimliği (<code>AD_ID</code>), IP adresine
+        dayalı yaklaşık konum, cihaz bilgileri, reklam etkileşimleri ve tanılama verileri işlenebilir.
+      </li>
+      <li>
+        <strong>Uygulama içi satın alma bilgileri:</strong> "Reklamları Kaldır" seçeneği
+        satın alındığında ödeme işlemi doğrudan Google Play Billing tarafından yürütülür. Kredi kartı
+        veya banka bilgileriniz tarafımızca görülmez ve saklanmaz; yalnızca satın alma durumunuz
+        reklamları gizlemek için doğrulanır.
+      </li>
+      <li>
+        <strong>Cihaz izinleri ve bildirimler:</strong> Yerel hatırlatıcı bildirimleri ve PDF/Excel
+        dışa aktarma özellikleri yalnızca ilgili işlevi kullandığınızda veya izin verdiğinizde çalışır.
       </li>
     </ul>
 
-    <h2>2. Verilerin Kullanımı ve Paylaşımı</h2>
+    <h2>2. Üçüncü Taraf Hizmetler ve Paylaşım</h2>
     <p>
-      Verileriniz üçüncü taraflara satılmaz veya kiralanmaz. Altyapı sağlayıcıları (örneğin
-      Firebase ve barındırma sağlayıcıları), yalnızca hizmetin teknik olarak çalışması kapsamında
-      veri işler.
+      Kişisel verileriniz tarafımızca üçüncü taraflara satılmaz veya kiralanmaz. Uygulamanın
+      çalışması için kullanılan başlıca üçüncü taraf hizmet sağlayıcılar şunlardır:
+    </p>
+    <ul>
+      <li>
+        <strong>Google Firebase (Authentication &amp; Firestore):</strong> Oturum açma ve bulut
+        veri senkronizasyonu için kullanılır.
+      </li>
+      <li>
+        <strong>Google AdMob:</strong> Uygulama içi reklamların sunulması ve raporlanması için
+        kullanılır. İlgili bölgelerde (ör. AEA/İngiltere) reklam rıza tercihleri Google’ın onay
+        ekranı üzerinden yönetilir.
+      </li>
+      <li>
+        <strong>Google Play Hizmetleri / Faturalandırma:</strong> "Reklamları Kaldır" satın alma
+        işlemleri için kullanılır.
+      </li>
+    </ul>
+    <p>
+      Google’ın verileri nasıl işlediğine ilişkin ayrıntılara
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a>
+      ve
+      <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Reklam Politikası</a>
+      sayfalarından ulaşabilirsiniz.
     </p>
 
-    <h2>3. Veri Silme ve İletişim</h2>
+    <h2>3. Reklam Tercihleri</h2>
     <p>
-      Cihazınızdaki yerel verileri uygulama içinden veya uygulama verilerini temizleyerek
-      silebilirsiniz. Bulut verilerinizin silinmesi veya gizlilik ile ilgili sorularınız için
-      bize ulaşabilirsiniz.
+      Cihazınızın <strong>Ayarlar → Google → Reklamlar</strong> menüsünden reklam kimliğinizi
+      sıfırlayabilir veya kişiselleştirilmiş reklam tercihlerinizi yönetebilirsiniz. İsterseniz
+      uygulama içindeki "Reklamları Kaldır" seçeneğiyle banner reklamları tamamen kapatabilirsiniz.
+    </p>
+
+    <h2>4. Çocukların Gizliliği</h2>
+    <p>
+      Harcama Takip, 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaşından küçük
+      bireylerden kişisel veri toplamaz.
+    </p>
+
+    <h2>5. Veri Silme ve İletişim</h2>
+    <p>
+      Cihazınızdaki yerel verileri uygulama içinden veya cihaz ayarlarından uygulama verilerini
+      temizleyerek silebilirsiniz. Bulut hesabınızı ve ilişkili verilerinizi doğrudan uygulama
+      içinden veya e-posta yoluyla sildirebilirsiniz.
     </p>
     <p>
       <strong>İletişim:</strong> <a href="mailto:aanonymouslabs01@gmail.com">aanonymouslabs01@gmail.com</a>
@@ -123,19 +168,19 @@
       <h3>1. Silme Adımları</h3>
       <ol>
         <li>
-          Cihazınızdaki yerel kayıtları (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık
-          verileri) uygulama içindeki silme seçeneklerinden veya cihaz ayarlarından uygulama
-          verilerini temizleyerek doğrudan silebilirsiniz.
+          <strong>Uygulama içinden hızlı silme:</strong> Uygulamada
+          <strong>Ayarlar → Hesabımı ve Bulut Verilerimi Sil</strong> seçeneğini kullanarak
+          hesabınızı ve Firebase’de kayıtlı tüm bulut verilerinizi anında silebilirsiniz.
         </li>
         <li>
-          Bulut senkronizasyonu veya Firebase altyapısında tutulan
-          hesap veya bulut verilerinizin silinmesini istemek için
-          <strong>aanonymouslabs01@gmail.com</strong> adresine e-posta gönderin.
+          <strong>Yerel veriler:</strong> Cihazınızdaki kayıtları uygulama içindeki sıfırlama
+          seçeneğinden veya cihaz ayarlarından uygulama verilerini temizleyerek silebilirsiniz.
         </li>
         <li>
-          Talebinizi işleme alabilmemiz için e-postanın konu satırına
-          <em>"Harcama Takip Hesap ve Veri Silme Talebi"</em> yazın ve hesapla ilişkili
-          oturum/e-posta bilginizi belirtin.
+          <strong>E-posta ile talep:</strong> Uygulamaya erişiminiz yoksa
+          <strong>aanonymouslabs01@gmail.com</strong> adresine konu satırı
+          <em>"Harcama Takip Hesap ve Veri Silme Talebi"</em> olacak şekilde hesap e-posta
+          adresinizi belirterek yazabilirsiniz.
         </li>
       </ol>
 
@@ -143,14 +188,13 @@
       <ul>
         <li>
           <strong>Silinen veriler:</strong> Talep doğrulandığında kullanıcıya ait bulut kayıtları,
-          finansal kayıtlar (gelir, gider, taksit, bütçe, hatırlatıcı ve varlık kayıtları) ve
-          ilişkili hesap/senkronizasyon verileri sistemlerden silinir.
+          finansal kayıtlar (gelir, gider, taksit, bütçe, hedefler, tekrarlayan işlemler,
+          hatırlatıcı ve varlık kayıtları) ve ilişkili hesap/senkronizasyon verileri sistemlerden silinir.
         </li>
         <li>
-          <strong>Saklama süresi:</strong> Silme talepleri makul operasyonel süre içinde (en geç 30
-          gün içinde) tamamlanır. Yasal yükümlülükler, güvenlik kayıtları veya teknik yedekleme
-          döngüleri nedeniyle zorunlu olarak tutulması gereken kayıtlar, ilgili mevzuat veya
-          yedekleme süresi dolduktan sonra kaldırılır.
+          <strong>Saklama süresi:</strong> E-posta ile iletilen silme talepleri en geç 30 gün
+          içinde tamamlanır. Yasal yükümlülükler, güvenlik kayıtları veya Google Play faturalandırma
+          kayıtları gibi zorunlu tutulması gereken kayıtlar ilgili mevzuat süresi dolduktan sonra kaldırılır.
         </li>
       </ul>
 
